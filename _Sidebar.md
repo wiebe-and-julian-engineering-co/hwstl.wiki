@@ -1,5 +1,5 @@
 * [Home](Home)
-* [HAL](HAL)
+* [HAL](https://github.com/wiebe-en-julian-engineering-co/hwstl/wiki/HAL-(Hardware-Abstraction-Library))
   * [GPIO](GPIO)
   * [Interrupts](Interrupts)
   * [Streams](Streams)
