@@ -2,7 +2,7 @@
 You may configure a GPIO pin to only be input or output driven. Also, it is possible to do both.
 
 ### Input driven
-To set a GPIO pin to input driven, please use the `hwstl::make_ipin(pin_numbers)` function.
+To set a GPIO pin to input driven, please use the `hwstl::make_ipin(pin_number)` function.
 
 Example: configure pin D7 on an Arduino based board to be input driven.
 ```cpp
@@ -12,7 +12,7 @@ auto [d7] = hwstl::make_ipin(
 ```
 
 ### Output driven
-To set a GPIO pin to output driven, please use the `hwstl::make_opin(pin_numbers)` function.
+To set a GPIO pin to output driven, please use the `hwstl::make_opin(pin_number)` function.
 
 Example: configure pin D13, in most cases the onboard LED, on an Arduino based board to be output driven.
 ```cpp
@@ -22,7 +22,7 @@ auto [d13] = hwstl::make_opin(
 ```
 
 ### Input and output driven
-To set a GPIO pin to input/output driven, please use the `hwstl::make_iopin(pin_numbers)` function.
+To set a GPIO pin to input/output driven, please use the `hwstl::make_iopin(pin_number)` function.
 
 Example: configure pin D13, in most cases the onboard LED, on an Arduino based board to be output driven.
 ```cpp
