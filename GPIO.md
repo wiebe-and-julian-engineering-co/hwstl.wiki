@@ -42,3 +42,27 @@ auto [d5, d13] = hwstl::make_iopin(
 );
 ```
 Note that pins D5 and D7 are both in input/output mode.
+
+## Using GPIO pins
+If you've configured some GPIO pins, you may now proceed to do something with them.
+
+### Input
+You may get the level of a GPIO pin.
+
+Example (D7 is configured to be input driven):
+```cpp
+bool pin_val = d7.get();
+```
+
+### Output
+You may set the level of a GPIO pin to HIGH or LOW.
+
+High:
+```cpp
+d5.set(1);
+```
+
+Low:
+```cpp
+d5.set(0);
+```
