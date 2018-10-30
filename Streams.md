@@ -35,7 +35,7 @@ hwstl::cout << f_number << hwstl::endl;
 ## Stream Manipulators
 To change the numeric format of data to a type that differs from the defaults decimal format (base 10) you may use stream manipulators.
 Currently, the following manipulators are supported:
-- `hwstl::hex`: to display as hexadecimal (base 16).
-- `hwstl::dec`: to display as decimal (base 10).
-- `hwstl::oct`: to display as octal (base 8).
-- `hwstl::bin`: to display as binary (base 2).
+- `hwstl::hex` to display as hexadecimal (base 16).
+- `hwstl::dec` to display as decimal (base 10).
+- `hwstl::oct` to display as octal (base 8).
+- `hwstl::bin` to display as binary (base 2).
