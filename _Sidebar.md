@@ -3,4 +3,5 @@
   * [GPIO](GPIO)
   * [Interrupts](Interrupts)
   * [Streams](Streams)
+* [Targets](Targets)
 * [About](About)
