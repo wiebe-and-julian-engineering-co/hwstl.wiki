@@ -41,4 +41,4 @@ auto [d5, d13] = hwstl::make_iopin(
     hwstl::target::pin::d7
 );
 ```
-Note that both pins D5 and D7 are now in input/output mode.
+Note that pins D5 and D7 are both in input/output mode.
