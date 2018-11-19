@@ -34,7 +34,7 @@ float f_number = 2.43;
 hwstl::cout << number << hwstl::endl;
 hwstl::cout << f_number << hwstl::endl;
 ```
-⚠️ Users should avoid printing floating point decimals when possible to maintain a higher performance level.
+⚠️ Users should **avoid printing floating point decimals** when possible to maintain a higher performance level.
 
 ## Stream Manipulators
 To change the numeric format of data to a type that differs from the defaults decimal format (base 10) you may use stream manipulators.
