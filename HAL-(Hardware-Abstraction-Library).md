@@ -1,4 +1,4 @@
-The goal of the hardware abstract library (HAL) is to provide you as an end user a fluent and universal experience while programming your application for your targets. To learn more about the principle of HAL used within hwstl, please refer to the _internal software architecture_ section below.
+The goal of the hardware abstract library (HAL) is to provide you as an end user a fluent and universal experience while programming your application for your targets. To learn more about the principle of HAL used within hwstl, please refer to the [internal software architecture](#internal-software-architecture) section below.
 
 ## Internal software architecture
 The internal software architecture of hwstl can be split into three layers:
