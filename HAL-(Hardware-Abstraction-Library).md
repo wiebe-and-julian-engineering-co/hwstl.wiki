@@ -13,4 +13,4 @@ This is the interface provided to you as end user.
 Is responsible for maintaining a simular way of implementation for each target, which makes it easier to add new targets.
 
 ### Target implementation
-The target implementation itself. Responsible for direct hardware access, according to the rules set by the subframework. 
+The target implementation itself. Responsible for direct hardware access, according to the implementation set by the subframework. 
