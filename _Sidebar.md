@@ -8,4 +8,5 @@
   * [SPI](SPI)
 * [Targets](Targets)
   * [Add new](target-add-new)
+* [Spec](Specification)
 * [About](About)
